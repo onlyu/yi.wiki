@@ -10,9 +10,9 @@ This is a fork of yi-editor/yi, but made some change for emacsers.
 
 ## How to use it
 ***
-1. clone
-   `clone git://github.com/onlyu/yi.git`
-2. build and run
+1. Clone
+   >`clone git://github.com/onlyu/yi.git`
+2. Build and run
    `./yi/yi.sh`
 
 ***
