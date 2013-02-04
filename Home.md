@@ -18,6 +18,6 @@ This is a fork of yi-editor/yi, but made some change for emacsers.
    `./yi/yi.sh`
 
 ***
-I think is it more friendly to use then the original version of yi-editor, please have a try, if you like it, please give me some advice. I'll keep on working on it, make it our best editor.
+I think it's more friendly then the original version of yi-editor, please have a try! If you like it, please give me some advice. I'll keep on working on it, make it our best editor.
 
 My email is **efiish (at) gmail (dot) com**. Thanks!
