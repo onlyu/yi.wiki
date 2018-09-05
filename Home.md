@@ -1,5 +1,5 @@
 This is a fork of yi-editor/yi, but made some change for emacsers.
-<p> test </p>
+
 ## Changes
 ***
 
